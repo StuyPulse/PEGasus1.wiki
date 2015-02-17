@@ -5,5 +5,5 @@
 * youdumbshit
 * Justin time
 * Stadick Discharge
-* ... and anything in that direction
+* ... and anything else that goes in that direction.
 * Remove the semicolons!
